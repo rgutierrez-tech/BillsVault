@@ -30,7 +30,7 @@ For an account balance, loans and installment plans only reflect the **current m
 The balance only considers transactions that have already occurred (dated today or earlier). Future occurrences of a recurring transaction don't count yet, because they haven't happened.
 
 ### Is my data backed up? Does it sync across devices?
-Yes. MoneyManager uses iCloud (CloudKit) to store and sync your information across your devices signed in to the same iCloud account. Make sure you're signed in to iCloud and that sync is enabled.
+Yes. BillsVault uses iCloud (CloudKit) to store and sync your information across your devices signed in to the same iCloud account. Make sure you're signed in to iCloud and that sync is enabled.
 
 ### Can I export my data?
 Yes. Go to **Settings → Data → Export to CSV** to generate a file with all your transactions, ready for backup or to open in Excel/Numbers.
@@ -42,6 +42,6 @@ Spanish, English, and Japanese. The app follows the language set on your iPhone.
 The default currency is the Mexican peso (MXN).
 
 ### I'm not getting reminders.
-Make sure you've granted notification permission to MoneyManager in **iOS Settings → Notifications → MoneyManager**, and that your cards and loans have their payment day set.
+Make sure you've granted notification permission to BillsVault in **iOS Settings → Notifications → BillsVault**, and that your cards and loans have their payment day set.
 
 ## Privacy
