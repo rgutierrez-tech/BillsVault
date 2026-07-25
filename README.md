@@ -45,3 +45,6 @@ The default currency is the Mexican peso (MXN).
 Make sure you've granted notification permission to BillsVault in **iOS Settings → Notifications → BillsVault**, and that your cards and loans have their payment day set.
 
 ## Privacy
+
+Bills Vault stores your information on your device and in your private iCloud. We don't collect, sell, or share your financial data, and the app contains no ads or third-party trackers.
+
